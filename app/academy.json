@@ -1,0 +1,246 @@
+{
+  "name": "ÉLARA",
+  "logo": "",
+  "languages": [
+    "ro",
+    "en",
+    "ru"
+  ],
+  "currency": "EUR",
+  "demo": true,
+  "colors": {
+    "paper": "#FAF7F2",
+    "nude": "#E8D5C8",
+    "pink": "#C99C94",
+    "ink": "#302522",
+    "gold": "#B89B72",
+    "accent": "#925e53",
+    "serif": "Cormorant Garamond",
+    "sans": "Manrope"
+  },
+  "address": "Str. Exemplu 12, Chișinău",
+  "map": "Chișinău, Moldova",
+  "hours": "Mo–Sa  09:00–18:00",
+  "phone": "+373 00 000 000",
+  "whatsapp": "37300000000",
+  "email": "studio@elara.example",
+  "socials": {
+    "Instagram": "",
+    "TikTok": "",
+    "Facebook": ""
+  },
+  "methods": [
+    "form",
+    "whatsapp",
+    "email"
+  ],
+  "slides": [
+    "hero",
+    5,
+    2
+  ],
+  "portrait": 0,
+  "trainer": "Elena Radu",
+  "bio": "Sunt Elena, trainer și fondatoarea ÉLARA. De opt ani lucrez în salon, iar de patru ani predau. La fiecare lecție îți arăt mișcarea, apoi lucrăm împreună până când o poți repeta singură.|I’m Elena, founder and educator at ÉLARA. I’ve spent eight years in the salon and four teaching. I demonstrate each movement, then we practise together until you can do it on your own.|Я Елена, преподаватель и основательница ÉLARA. Восемь лет работаю в салоне, четыре года преподаю. На занятиях я показываю каждое движение, а затем мы вместе отрабатываем его, пока ты не сможешь повторить его сама.",
+  "qualification": "Tehnician manichiurist • Certificat de formator|Nail technician • Trainer certificate|Мастер маникюра • Сертификат преподавателя",
+  "quote": "„Aș vrea să pleci de la curs știind de ce faci fiecare pas.”|“I want you to leave knowing why each step matters.”|«Мне важно, чтобы после курса ты понимала смысл каждого шага».",
+  "levels": [
+    "Începător|Beginner|Начальный",
+    "Intermediar|Intermediate|Средний",
+    "Avansat|Advanced|Продвинутый"
+  ],
+  "courses": [
+    [
+      1,
+      1,
+      0,
+      350,
+      "Curs de bază — Manichiură|Manicure foundations|Базовый курс маникюра",
+      "Prima manichiură completă, de la instrumente la finisaj.|Your first complete manicure, from tools to finish.|Первый маникюр от подготовки инструментов до финиша.",
+      [
+        "Igienă și instrumente|Hygiene and tools|Гигиена и инструменты",
+        "Forma și cuticula|Shaping and cuticle care|Форма и кутикула",
+        "Aplicarea culorii|Colour application|Нанесение цвета",
+        "Lucru pe model|Model practice|Практика на модели"
+      ]
+    ],
+    [
+      2,
+      2,
+      1,
+      190,
+      "Manichiură combinată|Combined manicure|Комбинированный маникюр",
+      "Combină lucrul manual cu freza pentru un contur precis.|Combine hand tools and an e-file for precise edges.|Сочетай ручную и аппаратную технику для точного контура.",
+      [
+        "Alegerea capetelor de freză|Choosing bits|Выбор фрез",
+        "Finisare cu foarfeca|Scissor finishing|Работа ножницами"
+      ]
+    ],
+    [
+      3,
+      3,
+      1,
+      280,
+      "Construcție cu gel|Gel extensions|Наращивание гелем",
+      "Construiește o formă echilibrată pe șablon.|Build balanced extensions on forms.|Моделируй на формах с правильной архитектурой.",
+      [
+        "Poziția șablonului|Form placement|Постановка формы",
+        "Apex și structură|Apex and structure|Апекс и архитектура",
+        "Pilire și finisaj|Filing and finishing|Опил и финиш"
+      ]
+    ],
+    [
+      4,
+      4,
+      2,
+      210,
+      "Perfecționare tehnică|Technique refinement|Повышение квалификации",
+      "Analizează și corectează greșelile din lucrările tale.|Identify and correct mistakes in your salon work.|Разбери и исправь ошибки в своих работах.",
+      [
+        "Analiza lucrărilor|Portfolio review|Разбор работ",
+        "Corecții pe model|Corrections on a model|Коррекция на модели"
+      ]
+    ],
+    [
+      5,
+      5,
+      1,
+      140,
+      "Nail Art Masterclass|Nail art masterclass|Мастер-класс по дизайну",
+      "Creează linii fine și accente metalice.|Create fine lines and metallic accents.|Освой тонкие линии и металлические акценты.",
+      [
+        "Controlul pensulei, compoziție și folie|Brush control, composition and foil|Кисть, композиция и фольга"
+      ]
+    ],
+    [
+      6,
+      6,
+      0,
+      390,
+      "Training individual VIP|Private VIP training|Индивидуальное обучение VIP",
+      "O zi dedicată tehnicii pe care vrei să o stăpânești.|A full day focused on your chosen technique.|Целый день практики по выбранной тобой технике.",
+      [
+        "Evaluare, demonstrație și practică ghidată|Assessment, demonstration and guided practice|Оценка навыков, показ и практика с преподавателем"
+      ]
+    ]
+  ],
+  "benefits": [
+    "Practică pe modele reale|Practice on live models|Практика на моделях",
+    "Grupe restrânse|Small groups|Небольшие группы",
+    "Materiale incluse|Materials included|Материалы включены",
+    "Atenție individuală|Individual attention|Личный подход",
+    "Suport după absolvire|Graduate support|Поддержка после курса",
+    "Tehnici moderne|Modern techniques|Современные техники"
+  ],
+  "gallery": [
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      "pair",
+      1
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      8,
+      4
+    ]
+  ],
+  "reviews": [
+    [
+      "Ana M.",
+      1,
+      "Acum știu cum să aleg forma potrivită pentru fiecare clientă. Cel mai mult m-a ajutat practica pe model.|I can now choose the right shape for each client. Working on a model helped me most.|Теперь я умею подбирать форму для каждой клиентки. Больше всего помогла практика на модели."
+    ],
+    [
+      "Irina S.",
+      3,
+      "Am înțeles în sfârșit cum să așez șablonul. Am repetat fiecare pas în ritmul meu.|I finally understood how to place the form. I could repeat every step at my own pace.|Наконец-то разобралась с постановкой формы. Каждый этап можно было повторить в своём темпе."
+    ]
+  ],
+  "faq": [
+    [
+      "Am nevoie de experiență?|Do I need experience?|Нужен ли опыт?",
+      "Pentru cursul de bază poți începe de la zero.|The foundation course starts from scratch.|Базовый курс можно начать с нуля."
+    ],
+    [
+      "Ce materiale primesc?|What materials are included?|Какие материалы входят?",
+      "Instrumente, geluri și consumabile pentru orele de practică.|Tools, gels and supplies for classroom practice.|Инструменты, гели и расходные материалы на время занятий."
+    ],
+    [
+      "Primesc un certificat?|Will I get a certificate?|Будет ли сертификат?",
+      "Certificat intern de participare, fără calificare de stat.|Academy attendance certificate, without state accreditation.|Внутренний сертификат участия без государственной аккредитации."
+    ],
+    [
+      "Cum pot plăti?|How can I pay?|Как оплатить?",
+      "Prin transfer sau numerar, după confirmare.|Bank transfer or cash after confirmation.|Переводом или наличными после подтверждения."
+    ],
+    [
+      "Se cere avans?|Is a deposit required?|Нужна ли предоплата?",
+      "Avans de 20% după confirmarea locului.|20% deposit after your place is confirmed.|20% после подтверждения места."
+    ],
+    [
+      "Pot anula rezervarea?|Can I cancel?|Как отменить запись?",
+      "Scrie-ne cu 72 de ore înainte pentru reprogramare sau rambursare.|Contact us 72 hours ahead to reschedule or request a refund.|Напиши за 72 часа для переноса или возврата."
+    ],
+    [
+      "Oferiți lecții individuale?|Do you offer private lessons?|Есть индивидуальные занятия?",
+      "Da, alege trainingul VIP și descrie obiectivul tău.|Yes, select VIP training and tell us your goal.|Да, выбери VIP и укажи цель занятия."
+    ],
+    [
+      "Ce suport primesc după curs?|What support follows the course?|Какая поддержка после курса?",
+      "Feedback pe fotografiile lucrărilor timp de 30 de zile.|Photo feedback on your work for 30 days.|Разбор фотографий работ в течение 30 дней."
+    ]
+  ],
+  "privacy": "Folosim datele pentru a răspunde cererii. Pentru acces sau ștergere, scrie-ne.|We use your details to respond to your request. Contact us for access or deletion.|Используем данные для ответа на заявку. Для доступа или удаления свяжись с нами.",
+  "terms": "Cererea nu garantează un loc. Confirmarea se face separat.|A request does not guarantee a place. Confirmation is separate.|Заявка не гарантирует место. Академия подтверждает запись отдельно.",
+  "words": [
+    "Despre noi|About us|О нас",
+    "Cursuri|Courses|Курсы",
+    "Calendar|Calendar|Календарь",
+    "Galerie|Gallery|Галерея",
+    "Recenzii|Reviews|Отзывы",
+    "Contact|Contact|Контакты",
+    "Înscrie-te|Apply now|Записаться",
+    "Descoperă cursurile|Explore courses|Выбрать курс",
+    "Vezi calendarul|View calendar|Расписание",
+    "Detalii|Details|Подробнее",
+    "Locuri libere|Places left|Свободных мест",
+    "Complet|Fully booked|Мест нет",
+    "Toate|All|Все",
+    "Exemplu demonstrativ • Fotografii, oferte, locuri și recenzii fictive|Demo • Sample photos, offers, seats and reviews|Демо • Фото, предложения, места и отзывы — примеры",
+    "Politica de confidențialitate|Privacy policy|Политика конфиденциальности",
+    "Termeni și condiții|Terms and conditions|Условия",
+    "Închide|Close|Закрыть",
+    "Înapoi|Previous|Назад",
+    "Înainte|Next|Вперёд",
+    "Nivel|Level|Уровень",
+    "Program|Curriculum|Программа",
+    "Ziua|Day|День",
+    "Alege o dată|Select a date|Выбери дату",
+    "Nu sunt grupe disponibile.|No sessions available.|Нет доступных групп.",
+    "Cerere de înscriere|Application|Заявка на обучение",
+    "Trimite cererea|Send application|Отправить заявку",
+    "Demonstrație. Nu se transmit date. Folosește date fictive.|Demo. Nothing is sent. Use fictional details.|Демо. Данные не отправляются. Используй вымышленные данные."
+  ]
+}
