@@ -45,3 +45,11 @@ dialog .close{line-height:1}
 @media(max-width:390px){.intro .label{font-size:12px}.intro .btn{width:100%}.intro .row{justify-content:center}}
 @media(min-width:700px) and (max-width:949px){.intro p{max-width:55ch}.intro{padding:6%}.cover{height:72vw}}
 @media(prefers-reduced-motion:no-preference){[data-slide]:not([hidden]){animation:reveal .4s ease-out}@keyframes reveal{from{opacity:.65}}}
+.controls {
+    font-size: 0;
+}
+
+.controls #count,
+.controls i {
+    display: none;
+}

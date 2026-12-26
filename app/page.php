@@ -20,7 +20,7 @@ $categories=array_map('tr',['Lucrări|Nails|Работы','Înainte și după|Be
 <h1><?=$headline[0]?><br><?=$headline[1]?><br><em><?=$headline[2]?></em></h1><p><?=$intro?></p>
 <div class="row"><a href="#courses" class="btn"><?=w(7)?> →</a><a href="#calendar" class="textlink"><?=w(8)?></a></div></div>
 <div class="cover"><?php foreach($a['slides'] as $i=>$image):?><img data-slide="hero" src="<?=asset($image)?>" alt="<?=tr('Manichiură|Manicure|Маникюр')?>" <?=$i?'hidden loading="lazy"':'fetchpriority="high"'?>><?php endforeach?>
-<div class="controls"><span id="count">01</span><i></i><?=sprintf('%02d',count($a['slides']))?><div><?php arrows('hero')?></div></div></div></div>
+<div class="controls"><i></i><?=sprintf('%02d',count($a['slides']))?><div><?php arrows('hero')?></div></div></div></div>
 <section id="about" class="columns"><img loading="lazy" src="<?=asset($a['portrait'])?>" alt="<?=h($a['trainer'])?>"><div><div class="label"><?=w(0)?></div><h2><?=h($a['trainer'])?></h2><p><?=tr($a['bio'])?></p><strong><?=tr($a['qualification'])?></strong><blockquote><?=tr($a['quote'])?></blockquote><?php note()?></div></section>
 <section id="courses"><h2><?=w(1)?></h2><?php note()?><div class="grid">
 <?php foreach($courses as [$id,$photo,$level,$price,$title,$desc,$days]):
