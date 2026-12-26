@@ -54,4 +54,5 @@ UPDATE public.applications SET status='cancelled' WHERE id=123;
 
 Запустите php tests/check.php для проверки шаблона, экранирования и CSRF без БД. В тестовой БД убедитесь, что под elara_login доступен SELECT из schedule и запрещён SELECT из applications. Для будущей админки экранируйте данные при выводе через h(). Поле message хранится как обычный текст. Доступ к заявкам через сайт отсутствует.
 #   E l a r a N a i l  
+ #   E l a r a N a i l  
  
