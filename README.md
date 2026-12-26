@@ -1,19 +1,54 @@
-# ÉLARA — PHP 8.3+ / PostgreSQL
+# ÉLARA Nail Academy
 
-## Открыть на Windows
+Сайт школы маникюра на румынском, английском и русском языках. Посетительница может сравнить шесть курсов, посмотреть работы учениц, выбрать дату и отправить заявку. Место занимает только подтверждённая заявка.
 
-Распакуйте архив. Если PHP доступен через PATH, запустите start-demo.bat и откройте http://127.0.0.1:8080/?lang=ru. Варианты языка — ro, en, ru. Демо работает без БД, выводит пример расписания и не сохраняет данные. Остановить сервер можно сочетанием Ctrl+C. Двойной щелчок по index.php не запустит приложение.
+**Стек** · PHP 8.3+ · PostgreSQL 15+ · HTML · CSS · JavaScript
 
-На Linux или macOS из каталога проекта выполните LOCAL_HTTP=1 APP_MODE=demo php -S 127.0.0.1:8080 -t public
+## Быстрый запуск
 
-## Рабочая форма
+Для демонстрации достаточно PHP. Расписание формируется автоматически, заявки не сохраняются.
 
-1. Убедитесь, что в php -m есть PDO, pdo_pgsql и session. В Windows при необходимости включите extension=pdo_pgsql в php.ini. Укажите доступную для записи папку session.save_path вне public.
+### Windows
+
+Запустите `start-demo.bat` или откройте PowerShell в корне проекта и выполните команды ниже.
+
+```powershell
+$env:LOCAL_HTTP = '1'
+$env:APP_MODE = 'demo'
+php -S 127.0.0.1:8080 -t public
+```
+
+### Linux и macOS
+
+```bash
+LOCAL_HTTP=1 APP_MODE=demo php -S 127.0.0.1:8080 -t public
+```
+
+Откройте сайт в браузере и выберите язык. Чтобы остановить сервер, нажмите **Ctrl+C**.
+
+[Română](http://127.0.0.1:8080/?lang=ro) · [English](http://127.0.0.1:8080/?lang=en) · [Русский](http://127.0.0.1:8080/?lang=ru)
+
+## Структура проекта
+
+| Путь | Назначение |
+| --- | --- |
+| `public/` | Корень сайта, точка входа и статические файлы |
+| `app/academy.json` | Курсы, цены, контакты, переводы и оформление |
+| `app/page.php`, `app/form.php` | Шаблоны страницы и формы |
+| `app/security.php` | Сессии, проверка данных и запросы через PDO |
+| `database/` | Схема PostgreSQL, права доступа и тестовые данные |
+| `tests/check.php` | Проверки демоверсии без базы данных |
+
+## Подключение PostgreSQL
+
+> В режиме `APP_MODE=database` форма сохраняет заявки даже с включённым флагом `demo` в настройках академии. Для проверки используйте вымышленные данные.
+
+1. Убедитесь, что в `php -m` есть PDO, pdo_pgsql и session. В Windows при необходимости включите extension=pdo_pgsql в php.ini. Укажите доступную для записи папку session.save_path вне public.
 2. В PostgreSQL 15+ создайте отдельную пустую базу elara. В DBeaver подключитесь к ней как владелец схемы с правом создания ролей. По очереди выполните database/schema.sql и database/security.sql. Если у вас уже есть БД из предыдущего архива, сделайте резервную копию и примените только security.sql. Скрипты рассчитаны на однократный запуск. Для нескольких БД в одном кластере задайте уникальное имя роли вместо elara_web в каждом проекте.
-3. Для теста на пустой базе выполните database/sample.sql. В рабочей базе добавляйте реальные занятия вручную. Создайте отдельного пользователя elara_login без административных прав командой CREATE ROLE elara_login LOGIN IN ROLE elara_web; Установите ему уникальный пароль через интерфейс DBeaver или командой \password elara_login в psql. Не используйте владельца БД в приложении.
+3. Для теста на пустой базе выполните database/sample.sql. В рабочей базе добавляйте реальные занятия вручную. Создайте отдельного пользователя elara_login без административных прав командой `CREATE ROLE elara_login LOGIN IN ROLE elara_web;`. Установите ему уникальный пароль через интерфейс DBeaver или командой \password elara_login в psql. Не используйте владельца БД в приложении.
 4. В PowerShell из папки проекта выполните следующие команды. Для локальной проверки ключ создаётся при старте. На сервере задайте постоянный секрет в переменных окружения.
 
-~~~powershell
+```powershell
 $env:APP_MODE = 'database'
 $env:LOCAL_HTTP = '1'
 $env:DB_DSN = 'pgsql:host=127.0.0.1;port=5432;dbname=elara'
@@ -21,7 +56,7 @@ $env:DB_USER = 'elara_login'
 $env:DB_PASSWORD = (Get-Credential -UserName $env:DB_USER -Message 'PostgreSQL').GetNetworkCredential().Password
 $env:APP_KEY = php -r "echo bin2hex(random_bytes(32));"
 php -S 127.0.0.1:8080 -t public
-~~~
+```
 
 Проверьте http://127.0.0.1:8080/. В режиме database заявки сохраняются даже при demo=true. В этом случае на сайте стоит предупреждение о тесте. Перед запуском для покупателей замените тестовые тексты и выставьте demo=false в app/academy.json. Для открытия WhatsApp и email нужны действующие контакты и demo=false. Эти каналы открывают черновик в приложении клиента. Только основная форма регистрирует заявку в PostgreSQL.
 
@@ -29,13 +64,13 @@ php -S 127.0.0.1:8080 -t public
 
 В DBeaver под учётной записью оператора с соответствующими правами выполните нужную команду отдельно. Значения 1 и 123 приведены для примера.
 
-~~~sql
+```sql
 INSERT INTO public.sessions(course,starts,capacity) VALUES (1,CURRENT_DATE+14,6);
 SELECT * FROM public.schedule ORDER BY date;
 SELECT a.*,s.course,s.starts FROM public.applications a JOIN public.sessions s ON a.slot=s.id WHERE a.status='pending';
 SELECT public.confirm_application(123);
 UPDATE public.applications SET status='cancelled' WHERE id=123;
-~~~
+```
 
 Подтверждайте заявки через функцию. Только подтверждённая запись уменьшает остаток. Уведомления и подтверждение вручную. Отдельной панели администратора нет.
 
@@ -53,6 +88,3 @@ UPDATE public.applications SET status='cancelled' WHERE id=123;
 В приложении задан лимит 10 отправок за 10 минут на сессию. БД ограничивает валидные попытки шестью за фиксированное десятиминутное окно по HMAC от REMOTE_ADDR. За прокси настройте восстановление адреса клиента только от доверенного прокси, иначе посетители разделят один лимит. Ограничьте входящие запросы и размер тела также на веб-сервере. Устаревшие счётчики периодически очищаются при новых заявках. Для удаления при отсутствии трафика запланируйте DELETE FROM public.attempts WHERE bucket < floor(extract(epoch FROM now())/600)-1;
 
 Запустите php tests/check.php для проверки шаблона, экранирования и CSRF без БД. В тестовой БД убедитесь, что под elara_login доступен SELECT из schedule и запрещён SELECT из applications. Для будущей админки экранируйте данные при выводе через h(). Поле message хранится как обычный текст. Доступ к заявкам через сайт отсутствует.
-#   E l a r a N a i l  
- #   E l a r a N a i l  
- 
